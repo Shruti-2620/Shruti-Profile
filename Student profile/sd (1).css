@@ -1,0 +1,194 @@
+/* ============================================
+   STUDENT PROFILE — COLOR SYSTEM
+   Wine + gold, with a muted teal accent for links.
+   Ties back to the deep maroon already in your nav bar.
+   ============================================ */
+
+:root {
+    --color-wine-dark: #4A0E1F;   /* deep wine — nav bar, headings */
+    --color-wine-light: #7A2438;  /* lighter wine — hover states */
+    --color-gold: #D4A657;        /* warm gold — highlights, mark tags */
+    --color-teal: #2F6F6D;        /* muted teal — links, info accents */
+    --color-cream: #FAF7F2;       /* soft ivory — page background */
+    --color-text: #2B2320;        /* warm near-black — body text */
+    --color-text-muted: #6B5F58;  /* muted brown-grey — captions, footer */
+    --color-error: #B23A48;       /* warm red — form errors */
+}
+
+body {
+    background-color: var(--color-cream);
+    color: var(--color-text);
+    font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+}
+
+/* ---------- Header / nav ---------- */
+#nvd {
+    padding: 14px 0;
+    background-color: var(--color-wine-dark);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-pills .nav-link {
+    color: var(--color-cream);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    font-family: "Poppins", sans-serif;
+    font-size: 0.9rem;
+}
+
+.nav-pills .nav-link:hover {
+    color: var(--color-gold);
+}
+
+.nav-pills .nav-link.active {
+    background-color: var(--color-gold);
+    color: var(--color-wine-dark);
+}
+
+/* ---------- Page container / section rhythm ---------- */
+main.container {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.card-section {
+    background-color: #fff;
+    border: 1px solid rgba(74, 14, 31, 0.08);
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(74, 14, 31, 0.06);
+    padding: 32px;
+    margin-bottom: 32px;
+}
+
+.profile-photo {
+    box-shadow: 0 6px 20px rgba(74, 14, 31, 0.15);
+}
+
+/* ---------- Headings ---------- */
+h1, h4, legend {
+    font-family: "Poppins", sans-serif;
+    color: var(--color-wine-dark);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h4 {
+    font-size: 1.15rem;
+    margin-bottom: 16px;
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--color-gold);
+    margin-top: 10px;
+    border-radius: 2px;
+}
+
+/* ---------- Highlights & links ---------- */
+mark {
+    background-color: var(--color-gold);
+    color: var(--color-wine-dark);
+    padding: 0 4px;
+    border-radius: 3px;
+}
+
+a {
+    color: var(--color-teal);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--color-wine-light);
+    text-decoration: underline;
+}
+
+.text-danger {
+    color: var(--color-wine-light) !important;
+}
+
+.text-info {
+    color: var(--color-teal) !important;
+}
+
+/* ---------- Experience / education lists ---------- */
+.exp ul {
+    list-style-type: square;
+}
+
+.exp h4::before {
+    color: var(--color-gold);
+}
+
+/* ---------- Contact section ---------- */
+.contact {
+    text-align: center;
+}
+
+.contact ul li {
+    margin-bottom: 6px;
+}
+
+/* ---------- Media ---------- */
+iframe, video {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    border-radius: 8px;
+}
+
+/* ---------- Review form ---------- */
+#review label,
+#review legend {
+    color: var(--color-wine-dark);
+    font-weight: 600;
+}
+
+#review .form-control {
+    border: 1px solid rgba(74, 14, 31, 0.2);
+}
+
+#review .form-control:focus {
+    border-color: var(--color-gold);
+    box-shadow: 0 0 0 0.2rem rgba(212, 166, 87, 0.35);
+}
+
+.btn-info {
+    background-color: var(--color-teal);
+    border-color: var(--color-teal);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-info:hover {
+    background-color: var(--color-wine-dark);
+    border-color: var(--color-wine-dark);
+}
+
+.error {
+    color: var(--color-error);
+    font-size: 0.85rem;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid rgba(74, 14, 31, 0.1);
+}
+
+footer p {
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+    margin: 0;
+}
