@@ -1,0 +1,3 @@
+function vfrom(){
+    document.getElemtById()
+}
